@@ -1,0 +1,27 @@
+[project]
+name = "agenticflow"
+version = "0.1.0"
+description = "100% Open-Source Multi-Agent Platform — Learn Agentic Engineering"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=0.3.0",
+    "langchain-ollama>=0.3.0",
+    "langchain-community>=0.3.0",
+    "langgraph>=0.4.0",
+    "chromadb>=1.0.0",
+    "sentence-transformers>=4.0.0",
+    "duckduckgo-search>=7.0.0",
+    "streamlit>=1.45.0",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.34.0",
+    "rich>=14.0.0",
+    "pydantic>=2.10.0",
+    "httpx>=0.28.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.11.0"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
